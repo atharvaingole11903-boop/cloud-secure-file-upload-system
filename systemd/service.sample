@@ -1,0 +1,13 @@
+[Unit]
+Description=Cloud Secure File Upload Service
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/opt/cloud_secure_file_upload_system
+ExecStart=/usr/bin/python3 /opt/cloud_secure_file_upload_system/main.py serve --port 8080
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
