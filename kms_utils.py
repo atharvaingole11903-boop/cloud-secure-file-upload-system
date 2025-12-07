@@ -1,3 +1,5 @@
+S3_BUCKET = "cloud-file-upload-atharva"
+KMS_KEY_ID = "arn:aws:kms:ap-south-1:380391637731:key/83cfb881-7f02-4e4f-a5c8-b38b4eae5651"
 import boto3
 import base64
 import logging
